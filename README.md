@@ -10,7 +10,7 @@
 <!-- 🔡 Typing Header -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=800&center=true&vCenter=true&repeat=true&width=700&height=60&color=A78BFA&background=00000000&lines=Hi%2C+I'm+Masud+Rana;Full-Stack+Developer+%26+Product+Engineer;Building+scalable%2C+AI-native+applications"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=800&center=true&vCenter=true&repeat=true&width=700&height=60&color=A78BFA&background=00000000&lines=Hi%2C+I'm+Mahin+WM;Full-Stack+Developer+%26+Product+Engineer;Building+scalable%2C+AI-native+applications"
     alt="Typing introduction"
   />
 </p>
